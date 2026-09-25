@@ -35,6 +35,10 @@ NEWS
 ======
 
 <!-- > <font color=red>News!</font> -->
+> 2026-09: Our one new paper on Model Cascades for LLM Inference is accepted by **NeurIPS (CCF A)**. <font color=red>Congratulations to Jianping!</font>
+>
+> 2026-09: Our one new paper on Learning-based Mechanism Design is accepted by **NeurIPS (CCF A)**. <font color=red>Congratulations to Peng Chen!</font>
+>
 > 2026-09: Our one new paper on Efficient Checkpointing in MoE is accepted by **ATC (CCF A)**. <font color=red>Congratulations to Guorui!</font>
 >
 > 2026-03: Our one new paper on Mixture-of-Experts based Models is accepted by **DAC (CCF A)**. <font color=red>Congratulations to Guorui!</font>
@@ -49,9 +53,9 @@ NEWS
 > 
 > 2024-04: Our one new paper on the survey of budget feasible mechanism design is accepted in **IJCAI (CCF A)**.
 > 
-> 2023-09: Our one new paper on budgeted pricing bandit is accepted in **JSAC (CCF A)**.
+<!-- > 2023-09: Our one new paper on budgeted pricing bandit is accepted in **JSAC (CCF A)**.
 > 
-> 2023-08: Our one new paper on auction mechanism design is accepted in **AIJ (CCF A)**.
+> 2023-08: Our one new paper on auction mechanism design is accepted in **AIJ (CCF A)**. -->
 
 
 <!-- This is the front page of a website that is powered by the [academicpages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the respository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this repository](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads! An older version of this template powers my own personal website at [stuartgeiger.com](http://stuartgeiger.com), which uses [this Github repository](https://github.com/staeiou/staeiou.github.io).
