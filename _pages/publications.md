@@ -14,7 +14,12 @@ author_profile: true
 Conference Papers
 ======
 
-(# means corresponding author)
+(# means corresponding author; * means equal contribution)
+
+- ![INFOCOM](https://img.shields.io/badge/INFOCOM-2026-005f73?style=for-thebadge&colorA=005f73&colorB=ffb703) **RESCUE: Opportunistic Online Scheduling of Model Retraining on Underutilized Edges**  
+  Jianping Huang, **Xiang Liu\***, Feng Shan  
+  In Proceedings of *IEEE Conference on Computer Communications (INFOCOM)*, 2026.   
+  [[PDF]](https://ieeexplore.ieee.org/abstract/document/11571203)  
 
 - ![INFOCOM](https://img.shields.io/badge/INFOCOM-2025-005f73?style=for-thebadge&colorA=005f73&colorB=ffb703) **CARE: Compatibility-Aware Incentive Mechanisms for Federated Learning with Budgeted Requesters**  
   **Xiang Liu**, Hau Chan, Minming Li, Xianlong Zeng, Chenchen Fu, Weiwei Wu  
