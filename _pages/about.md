@@ -35,6 +35,8 @@ NEWS
 ======
 
 <!-- > <font color=red>News!</font> -->
+> 2026-12: Our one new paper on Personalized Skill Routing is accepted by **AAAI (CCF A)**. <font color=red>Congratulations to Tianle and Yanghe!</font>
+>
 > 2026-09: Our one new paper on Model Cascades for LLM Inference is accepted by **NeurIPS (CCF A)**. <font color=red>Congratulations to Jianping!</font>
 >
 > 2026-09: Our one new paper on Learning-based Mechanism Design is accepted by **NeurIPS (CCF A)**. <font color=red>Congratulations to Peng Chen!</font>
