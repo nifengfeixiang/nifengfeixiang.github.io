@@ -18,14 +18,13 @@ I received my B.Sc. from [Dalian University of Technology](https://www.dlut.edu.
 Research Interests
 ======
 
+- **LLM-based Multi-agent System**: Orchestrate LLM agents that negotiate, coordinate, and self-improve through natural-language communication, leveraging emergent reasoning to solve cooperative or competitive tasks while maintaining interpretability and alignment.
+
 - **Auction and Pricing Mechanism**: Design strategy-proof and revenue-maximizing auctions that dynamically price divisible or indivisible goods under budget, capacity, and fairness constraints in various real-world applications.
 
 - **Online Learning Algorithm Design and Analysis**: Develop regret-optimal algorithms for bandit and full-information settings, providing tight theoretical guarantees and efficient implementations for non-stationary, combinatorial, or graph-structured action spaces.
 
 - **Reinforcement Learning**: Create sample-efficient RL methods, including model-based, model-free, and hybrid approaches, that handle large state-action spaces via function approximation, transfer learning, and safe exploration.
-
-- **LLM-based Multi-agent System**: Orchestrate LLM agents that negotiate, coordinate, and self-improve through natural-language communication, leveraging emergent reasoning to solve cooperative or competitive tasks while maintaining interpretability and alignment.
-
 
 I am always open to collaborating with researchers whose interests overlap, or even just touch, mine, and I am currently recruiting motivated **graduate students**; please feel free to reach out.
 
@@ -35,17 +34,17 @@ NEWS
 ======
 
 <!-- > <font color=red>News!</font> -->
-> 2026-12: Our one new paper on Personalized Skill Routing is accepted by **AAAI (CCF A)**. <font color=red>Congratulations to Tianle and Yanghe!</font>
+> 2026-12: Our one new paper on **Personalized Skill Routing** is accepted by **AAAI (CCF A)**. <font color=red>Congratulations to Tianle and Yanghe!</font>
 >
-> 2026-09: Our one new paper on Model Cascades for LLM Inference is accepted by **NeurIPS (CCF A)**. <font color=red>Congratulations to Jianping!</font>
+> 2026-09: Our one new paper on **Model Cascades for LLM Inference** is accepted by **NeurIPS (CCF A)**. <font color=red>Congratulations to Jianping!</font>
 >
-> 2026-09: Our one new paper on Learning-based Mechanism Design is accepted by **NeurIPS (CCF A)**. <font color=red>Congratulations to Peng Chen!</font>
+> 2026-09: Our one new paper on **Learning-based Auction Mechanism Design** is accepted by **NeurIPS (CCF A)**. <font color=red>Congratulations to Peng Chen!</font>
 >
-> 2026-09: Our one new paper on Efficient Checkpointing in MoE is accepted by **ATC (CCF A)**. <font color=red>Congratulations to Guorui!</font>
+> 2026-09: Our one new paper on **Efficient Checkpointing in MoE System** is accepted by **ATC (CCF A)**. <font color=red>Congratulations to Guorui!</font>
 >
-> 2026-03: Our one new paper on Mixture-of-Experts based Models is accepted by **DAC (CCF A)**. <font color=red>Congratulations to Guorui!</font>
+> 2026-03: Our one new paper on **Mixture-of-Experts based Models** is accepted by **DAC (CCF A)**. <font color=red>Congratulations to Guorui!</font>
 >
-> 2025-12: Our one new paper on model retraining is accepted by **INFOCOM (CCF A)**. <font color=red>Congratulations to Jianping!</font>
+> 2025-12: Our one new paper on **Online Model Retraining** is accepted by **INFOCOM (CCF A)**. <font color=red>Congratulations to Jianping!</font>
 >
 > 2025-02: Our one new paper on budgeted diffusion mechanism is accepted by **TMC (CCF A)**.
 >
