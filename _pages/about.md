@@ -34,7 +34,10 @@ NEWS
 ======
 
 <!-- > <font color=red>News!</font> -->
+
 > 2026-12: Our one new paper on **Value-Guided Skill Routing** is accepted by **ICLR (CCF A)**. <font color=red>Congratulations to Yanghe!</font>
+>
+> 2026-12: Our one new paper on **Adaptive Curriculum and Expert Allocation for Interactive Imitation** is accepted by **ICLR (CCF A)**.
 >
 > 2026-12: Our one new paper on **Personalized Skill Routing** is accepted by **AAAI (CCF A)**. <font color=red>Congratulations to Tianle and Yanghe!</font>
 >
